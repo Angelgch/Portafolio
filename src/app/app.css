@@ -1,0 +1,297 @@
+/* ESTILOS GLOBALES & PALETA DE COLORES */
+:root {
+  --bg-color: #0d0d0d;
+  --card-bg: #141414;
+  --card-border: #222222;
+  --text-primary: #ffffff;
+  --text-secondary: #999999;
+  --accent-orange: #ff4d00;
+  --accent-orange-hover: #e04400;
+  --font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  margin: 0;
+  padding: 0;
+}
+
+.portfolio-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 80px 20px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0 40px 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--text-primary);
+  border-bottom: 2px solid var(--text-primary);
+  padding-bottom: 2px;
+}
+
+/* HERO SECTION */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.greeting {
+  color: var(--accent-orange);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.job-title {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 5px 0 10px 0;
+  line-height: 1.1;
+}
+
+.location {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.bio {
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 550px;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-orange {
+  background-color: var(--accent-orange);
+  color: #ffffff;
+  padding: 8px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-orange:hover {
+  background-color: var(--accent-orange-hover);
+}
+
+.hero-avatar .avatar-frame {
+  width: 180px;
+  height: 180px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 77, 0, 0.3);
+  padding: 10px;
+  background-color: var(--card-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-frame img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* SECCIONES Y TÍTULOS */
+.section {
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.section-title .icon {
+  color: var(--accent-orange);
+}
+
+/* GRID DE PROYECTOS */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.project-card:hover {
+  border-color: #333333;
+  transform: translateY(-2px);
+}
+
+.project-card.highlighted {
+  border-color: var(--accent-orange);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-header h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.status-tag {
+  color: var(--accent-orange);
+  font-size: 10px;
+  font-weight: 700;
+  margin-top: 5px;
+  display: inline-block;
+}
+
+.project-desc {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin: 10px 0 15px 0;
+}
+
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  background-color: #000000;
+  color: var(--text-secondary);
+  border: 1px solid #222222;
+  font-size: 10px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.arrow {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+}
+
+.see-more {
+  display: inline-block;
+  color: var(--accent-orange);
+  text-decoration: none;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+/* STACK TECNOLÓGICO */
+.tech-group {
+  margin-bottom: 25px;
+}
+
+.tech-group h3 {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tech-badge {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  color: var(--text-primary);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* HABILIDADES BLANDAS */
+.soft-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.soft-skill-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.soft-skill-card h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+}
+
+.soft-skill-card p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .projects-grid,
+  .soft-skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+}   
